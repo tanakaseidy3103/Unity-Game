@@ -1,14 +1,14 @@
 # Seidy — Unity Game Project
 
-Projeto Unity (Seidy) para demonstração de habilidades em desenvolvimento de jogos. Inclui assets, cenas e scripts prontos para abrir no Unity Editor.
+This is the Seidy Unity project created as a portfolio piece to demonstrate game development skills. It contains assets, scenes and scripts ready to open in the Unity Editor.
 
-Como abrir:
-- Instale Unity Hub e a versão usada no projeto (ver [ProjectSettings/ProjectVersion.txt]).
-- Abra a pasta do projeto no Unity Hub.
+How to open:
+- Install Unity Hub and the Unity version specified in [ProjectSettings/ProjectVersion.txt].
+- Open this project folder in Unity Hub and load the project.
 
-Conteúdo relevante:
-- Pastas principais: `Assets/`, `ProjectSettings/`.
-- Scripts: `PlayerSpawner.cs`, `camerascript.cs`, `Player.cs` (exemplo de personagem).
+Key content:
+- Main folders: `Assets/`, `ProjectSettings/`.
+- Example scripts: `PlayerSpawner.cs`, `camerascript.cs`, `Player.cs`.
 
-Contato e objetivo:
-Estou candidatando-me a vagas em empresas de games; este repositório mostra projetos pessoais e capacidade técnica. Para adicionar currículo ou detalhes, edite este README com links para builds, vídeos e informações de contato.
+Purpose and contact:
+I am applying for game development positions and this repository showcases my personal project and technical abilities. Please add links to builds, demo videos, and contact details if you want to present this repository for job applications.

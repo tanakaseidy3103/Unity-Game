@@ -12,6 +12,8 @@
 
 # Visual Studio / Rider
 /.vs/
+/.vscode/
+*.code-workspace
 *.csproj
 *.unityproj
 *.sln
