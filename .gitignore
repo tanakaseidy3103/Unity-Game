@@ -1,0 +1,33 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+
+# Asset meta files are required for Unity projects, but they can be recreated/regenerated.
+# However, usually we want to keep them in Git. Let's make sure we exclude OS-specific files or IDE configs that aren't needed:
+.DS_Store
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.class
+*.log
+*.asset
+
+# Keep Assets and ProjectSettings and Packages!
+# But we can ignore IDE settings:
+.vs/
+.gradle/
+ExportedObj/
+.idea/
+.vscode/
